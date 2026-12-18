@@ -1,4 +1,4 @@
-# Images with the Nancy Grace Roman telescope for public outreach
+# Roman telescope images for public outreach
 
 This repository contains a set of useful codes created to improve the reduction and coaddition of observations made with the Nancy Grace Roman telescope for OPO, the Office of Public Outreach.
 
