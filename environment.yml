@@ -1,0 +1,24 @@
+name: flo
+channels:
+  - conda-forge
+dependencies:
+  - python=3.16
+  - jupyterlab
+  - matplotlib
+  - scipy
+  - healpy
+  - healsparse
+  - h5py
+  - statsmodels
+  - reproject==0.21
+  - pip
+  - pip:
+      - romancal==1.2.0
+      - pysiaf==0.30.0
+      - stpsf==2.3.1
+      - maskfill>=1.1.1
+variables:
+  STPSF_PATH: "'$HOME'/data/stpsf-data/"
+  CRDS_SERVER_URL: https://roman-crds.stsci.edu
+  CRDS_PATH: "'$HOME'/data/crds_cache/"
+  CRDS_CONTEXT: ''
