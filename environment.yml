@@ -1,4 +1,4 @@
-name: flo
+name: romanopo
 channels:
   - conda-forge
 dependencies:
