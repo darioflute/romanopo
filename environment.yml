@@ -2,7 +2,7 @@ name: flo
 channels:
   - conda-forge
 dependencies:
-  - python=3.16
+  - python=3.14
   - jupyterlab
   - matplotlib
   - scipy
